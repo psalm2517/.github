@@ -6,7 +6,7 @@ Instant screenshot capture with shareable links on your own domain. A fork of Sp
 
 [![Download](https://img.shields.io/badge/Download-.deb-7a1a34?style=for-the-badge)](https://github.com/psalm2517/loren/releases/latest)
 
-### <img src="cindermail.png" height="30" align="absmiddle"> [Cindermail](https://github.com/psalm2517/cindermail)
+### <img src="cindermail.png" height="30" align="absmiddle"> [Cindermail](https://github.com/Cindermail/cindermail)
 
 Disposable email delivered where you already are. Give out a throwaway address on a domain you own and get the mail on Discord, Telegram or Slack.
 
